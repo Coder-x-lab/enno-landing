@@ -576,8 +576,10 @@ ul li i {
     color: var(--preimary-heading-color) !important;
     border: 1.9px solid var(--preimary-heading-color);
     border-radius: 100%;
-    padding: 10px !important;
+    padding: 5px !important;
     cursor: pointer;
+    
+    margin-top: 100px !important;
 }
 .atag{
     text-decoration: none;
@@ -589,6 +591,10 @@ ul li i {
 .accpord:hover{
     color: #0d83fd !important;
 }
+.last {
+    margin-left: 40px !important;
+}
+
 
 
 
